@@ -1,3 +1,4 @@
+# Remove (unlink) a git package from repo.
 
 1. Delete the relevant section from the `.gitmodules` file.  The section would look similar to:
 
