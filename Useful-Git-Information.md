@@ -21,7 +21,7 @@
 
 Those steps will get you rid of that unwanted submodule.  
 
-# Title
+# Search and replace words within git repo.
 
 To search and replace a word within a git repo, use:
 
