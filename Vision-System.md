@@ -4,9 +4,10 @@
 
 `cd ~/arc/catkin_ws/src/realsense_camera`
 
+Unplug all connections and run:
+
 `sudo ./resetUSBports.sh`
 
-You will be prompted to unplug and replug camera usb connections. Restart pman.
 
 2. If 1 fails, try
 
