@@ -20,6 +20,8 @@ On main computer, do:
 5. Set Netmask -> 24
 6. Leave Gateway and DNS server empty
 
+Note: You only need to configure the main computer once, no matter how many raspberries and devices you have on the network.
+
 You can now ssh from main to raspberry using standard ssh command: 
 
 `ssh raspi@192.168.5.200`
