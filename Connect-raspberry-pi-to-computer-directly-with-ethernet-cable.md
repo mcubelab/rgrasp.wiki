@@ -26,4 +26,5 @@ You can now ssh from main to raspberry using standard ssh command:
 
 `ssh raspi@192.168.5.200`
 
-Note: if you want to be able to communicate to the raspi through ROS. Go into the enviroment (suction_env.sh) and set the variable ROS_MASTER_URI to be the right IP of the computer.
+Note: if you want to be able to communicate to the raspi through ROS. Go into the enviroment (suction_env.sh) and set the variable ROS_MASTER_URI to be the right IP of the computer. 
+Once done, you can ssh to the raspi, launch any node, and read the published topics from the computer.
